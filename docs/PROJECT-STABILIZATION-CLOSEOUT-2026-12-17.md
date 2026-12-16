@@ -27,7 +27,7 @@ Keep the mainline stable. Pause new product features and market-data expansion u
 | #514 — daily history extension through 2026-11-23 | Open, Draft (set during this checkpoint) | Keep isolated as a raw archive candidate. Do not merge into the canonical mainline until row-level review and source-rights/authenticity gates are resolved. The branch records 462 rows, 61 symbols, 40 sessions, with five OHLC-inconsistent index rows in the 2026-11-23 cohort and additional review findings in earlier cohorts. Investing.com is the sole stated provider. Preserve raw values; do not repair or treat the archive as accepted M61 evidence. |
 | #515 — completed daily OHLC lifecycle semantics | Open, Draft | Defer. It is a broad 384-commit / 75-file implementation and still lacks an approved provider/finality contract, trusted active calendar, durable scheduled worker, production adapter, and end-to-end acceptance. Do not merge or activate lifecycle automation until those independent gates pass. |
 | #321 — public COMI Strategy v0 diagnostic | Open, Draft | Keep as isolated diagnostic research only. Public availability does not establish market-data rights, provenance, corporate-action semantics, or point-in-time financial integrity. Do not merge as accepted M61 evidence or make profitability claims. |
-| #516 — proprietary license notice | Open, Draft (set during this checkpoint) | Keep pending a passing exact-head CI run and confirmation of the legal copyright-holder name. The PR itself changes only LICENSE and README; it is not merged. Do not claim the repository is licensed until the notice reaches main. |
+| #516 — proprietary license notice | Open, Draft (set during this checkpoint) | Keep pending a passing exact-head CI run and confirmation of the legal copyright-holder name. The PR itself changes only LICENSE and README; it is not merged. Do not claim the repository is licensed until the notice reaches main. |\n| #517 — stabilization closeout record | Open | Documentation-only checkpoint created from this review. Verify CI and review the recorded dispositions before merging. |
 
 Comments were added to #514 and #516 recording the reasons for their Draft status.
 
@@ -58,9 +58,9 @@ The README and hardening guide describe broad implemented capabilities, but the 
 
 ## Repository hygiene
 
-- The branch inventory contains more than 80 branch refs, including active PR branches, historical experiments, data probes, and duplicate/main-sync branches.
+- The branch inventory currently returns 87 branch refs, including active PR branches, historical experiments, data probes, and duplicate/main-sync branches.
 - `chore/refresh-frontend-lockfile` is not a safe cleanup candidate for reuse: it is diverged from main, 306 commits behind and 2 commits ahead. Inspect its two unique commits before deciding whether to cherry-pick or abandon it.
-- Issue #141 already defines the cleanup policy: retain main and active PR branches; delete only branches whose work is merged or explicitly abandoned after review.
+- Issue #141 already defines the cleanup policy: retain main and active PR branches; delete only branches whose work is merged or explicitly abandoned after review. A 2026-12-17 review comment records the 87-ref inventory and the no-bulk-deletion decision.
 - The connected GitHub actions available in this workflow do not expose a branch-ref deletion operation. No branches were deleted.
 
 **Decision:** No bulk deletion by naming pattern. Review branch heads and their unique commits first; then delete confirmed stale refs through GitHub UI or a local Git client.
