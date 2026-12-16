@@ -1,0 +1,53 @@
+PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Khaled Mohamed Abd Elbadei. All rights reserved.
+
+1. Ownership
+This repository and its original source code, documentation, designs, and other
+project materials (collectively, the "Software") are proprietary and protected
+by applicable copyright and other intellectual-property laws, except for
+third-party materials that are separately identified and governed by their
+own licenses or terms.
+
+2. No Public License Grant
+No license or other permission is granted to any person or entity to use,
+copy, modify, merge, publish, distribute, sublicense, sell, or otherwise
+exploit the Software, in whole or in part, unless the copyright owner gives
+prior written permission.
+
+Making this repository publicly viewable, or allowing access through GitHub,
+does not grant any rights to use, reproduce, modify, distribute, or commercially
+exploit the Software.
+
+3. Limited Permission
+You may view the repository through GitHub's website and use GitHub's ordinary
+interface features solely to inspect the publicly displayed material. This
+limited permission does not include downloading, cloning, executing,
+reproducing, modifying, or redistributing the Software, except where applicable
+law or a separate written permission allows it.
+
+4. Third-Party Materials
+Third-party libraries, dependencies, datasets, market data, trademarks, and
+other materials are not relicensed by this notice. They remain subject to their
+respective owners' licenses, terms of service, and applicable restrictions.
+Their inclusion or use in this project does not imply ownership by the
+copyright owner of this Software.
+
+5. Commercial Use and Separate Agreements
+Commercial deployment, hosted access, resale, redistribution, sublicensing,
+or incorporation of the Software into another product requires a separate
+written license agreement signed by the copyright owner.
+
+6. Disclaimer
+The Software is provided "AS IS", without warranties or conditions of any
+kind, to the maximum extent permitted by applicable law. The copyright owner
+shall not be liable for any claim, damages, or other liability arising from
+the use of the Software, subject to applicable law.
+
+7. No Waiver
+Failure to enforce any provision of this notice does not waive that provision.
+
+For permissions or licensing inquiries, contact the repository owner through
+the GitHub account that controls this repository.
+
+This notice is a project-level licensing statement and is not a substitute
+for legal advice or a jurisdiction-specific legal review.
