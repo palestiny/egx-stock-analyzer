@@ -2,6 +2,19 @@
 
 Python system for explainable analysis of Egyptian Exchange (EGX) stocks.
 
+## Copyright and License
+
+**Proprietary — All Rights Reserved.** The original EGX Stock Analyzer source code and
+project materials are not offered under an open-source license. No permission is
+granted to copy, modify, redistribute, sublicense, or commercially exploit this
+software without prior written permission from the copyright owner.
+
+The repository being public on GitHub does not make its source code open source.
+Third-party dependencies, datasets, and market-data providers remain subject to
+their own licenses and terms; this project notice does not override them.
+
+See the [LICENSE](LICENSE) file for the project-level terms and permissions.
+
 ## Financial Risk Disclaimer
 
 **For informational and educational research only.** This application is not investment, legal, tax, or financial advice and does not make a recommendation tailored to any individual. Market and financial data may be delayed, incomplete, revised, or incorrect; analytical scores and historical simulations are not guarantees of future results. Verify information with the relevant exchange and official disclosures, assess risk independently, and consult a qualified professional where appropriate. No brokerage order execution is provided.
